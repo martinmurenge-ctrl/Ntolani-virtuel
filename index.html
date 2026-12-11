@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="NTOLANI VIRTUEL — portail d'informations et d'actualités de l'école.">
+<title>NTOLANI VIRTUEL | Portail de l'école</title>
+<style>
+:root{--navy:#102747;--blue:#1769aa;--cyan:#20a6c7;--gold:#f0b429;--paper:#f4f7fb;--ink:#182538;--muted:#65758b;--white:#fff;--line:#dce5ef}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+header{background:linear-gradient(120deg,#102747,#1769aa);color:white}
+.topbar{max-width:1120px;margin:auto;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.5px}.logo{width:46px;height:46px;border-radius:12px;background:#fff;color:var(--navy);display:grid;place-items:center;font-weight:900;font-size:17px}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-size:14px;font-weight:700}nav a:hover{text-decoration:underline}
+.hero{max-width:1120px;margin:auto;padding:64px 22px 76px}.eyebrow{color:#bdeeff;font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.08;margin:12px 0}.hero p{max-width:650px;color:#e2edf8;font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.btn{border:0;border-radius:9px;padding:12px 18px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}.primary{background:var(--gold);color:#17243a}.secondary{border:1px solid #b8d5eb;color:white;background:transparent}
+main{max-width:1120px;margin:auto;padding:28px 22px 70px}.section{margin:38px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:18px}.section h2{font-size:26px;color:var(--navy);margin:0}.sub{color:var(--muted);margin:4px 0 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.card{background:white;border:1px solid var(--line);border-radius:15px;padding:20px;box-shadow:0 5px 18px #1027470a}.card h3{color:var(--navy);margin:0 0 8px}.tag{display:inline-block;border-radius:30px;padding:4px 10px;background:#e8f5fb;color:#12638b;font-size:12px;font-weight:700}
+.notice{border-left:4px solid var(--gold);background:#fff8e8;padding:16px 18px;border-radius:8px;color:#5b481b}
+.match{display:flex;justify-content:space-between;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding:13px 0}.match:last-child{border:0}.teams{font-weight:700}.result{color:var(--muted);font-size:13px}
+.person{min-height:125px;display:flex;gap:14px;align-items:center}.avatar{width:54px;height:54px;border-radius:50%;background:#e7f0fa;color:var(--blue);display:grid;place-items:center;font-weight:800}
+footer{background:#0d2039;color:#d7e3f1;padding:28px 22px;text-align:center;font-size:13px}.footer-inner{max-width:1120px;margin:auto}
+.admin{background:#fff;border:1px solid var(--line);border-radius:15px;padding:20px}.admin summary{font-weight:800;color:var(--navy);cursor:pointer}.admin-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:18px}.admin label{font-size:13px;font-weight:700;display:block}.admin input,.admin textarea{width:100%;margin:5px 0 12px;border:1px solid #cbd7e5;border-radius:8px;padding:10px;font:inherit}.admin textarea{min-height:75px}.admin small{color:var(--muted)}.admin-actions{display:flex;gap:10px;flex-wrap:wrap}.save{background:var(--blue);color:white}.reset{background:#edf1f6;color:#26364a}
+@media(max-width:650px){.topbar{align-items:flex-start;flex-direction:column}.hero{padding-top:45px}nav{gap:12px}.hero p{font-size:15px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <div class="brand"><div class="logo">NV</div><span>NTOLANI VIRTUEL</span></div>
+    <nav aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a><a href="#ecole">Notre école</a><a href="#equipe">Responsables</a><a href="#actualites">Actualités</a><a href="#matchs">Interclasses</a><a href="#admin">Administration</a>
+    </nav>
+  </div>
+  <div class="hero" id="accueil">
+    <div class="eyebrow">Le portail numérique de notre établissement</div>
+    <h1>Bienvenue sur<br>NTOLANI VIRTUEL</h1>
+    <p>Un espace pour présenter notre école, partager ses actualités et suivre les activités de la communauté scolaire.</p>
+    <div class="actions"><a class="btn primary" href="#ecole">Découvrir l'école</a><a class="btn secondary" href="#matchs">Voir les interclasses</a></div>
+  </div>
+</header>
+<main>
+  <section class="section" id="ecole">
+    <div class="section-head"><div><h2>À propos de notre école</h2><p class="sub">Son histoire, sa mission et ses valeurs.</p></div><span class="tag">Présentation officielle</span></div>
+    <div class="card"><h3 id="schoolName">École / établissement Ntolani</h3><p id="history">L'histoire de l'école sera publiée ici. Cette rubrique présentera sa création, son évolution, ses réalisations et sa vision pour l'avenir.</p></div>
+  </section>
+  <section class="section" id="equipe">
+    <div class="section-head"><div><h2>Les responsables</h2><p class="sub">Les informations officielles de l'établissement.</p></div></div>
+    <div class="grid">
+      <article class="card person"><div class="avatar">R</div><div><h3 id="rector">Recteur : à compléter</h3><p class="sub">Direction de l'établissement</p></div></article>
+      <article class="card person"><div class="avatar">D</div><div><h3 id="director">Directeur / D.D. : à compléter</h3><p class="sub">Responsable administratif</p></div></article>
+      <article class="card person"><div class="avatar">P</div><div><h3 id="focal">Point focal : à compléter</h3><p class="sub">Coordination du projet numérique</p></div></article>
+    </div>
+  </section>
+  <section class="section" id="actualites">
+    <div class="section-head"><div><h2>Actualités et annonces</h2><p class="sub">Les informations importantes de la vie scolaire.</p></div></div>
+    <div class="notice" id="announcement">Bienvenue sur NTOLANI VIRTUEL. Les annonces officielles seront ajoutées par l'équipe de gestion du site.</div>
+  </section>
+  <section class="section" id="matchs">
+    <div class="section-head"><div><h2>Tournoi interclasses</h2><p class="sub">Rencontres annoncées dans les notes de préparation du projet.</p></div><span class="tag">Calendrier à confirmer</span></div>
+    <div class="card">
+      <div class="match"><div><div class="teams">7ème A <span class="result">VS</span> 7ème D</div><div class="result">Rencontre annoncée : 05/12/2026</div></div><strong id="score1">Résultat à publier</strong></div>
+      <div class="match"><div><div class="teams">7ème B <span class="result">VS</span> 7ème E</div><div class="result">Rencontre annoncée : 05/12/2026</div></div><strong id="score2">Résultat à publier</strong></div>
+      <div class="match"><div><div class="teams">7ème C <span class="result">VS</span> 8ème C</div><div class="result">Rencontre annoncée : 05/12/2026</div></div><strong id="score3">Résultat à publier</strong></div>
+      <p class="sub">La date du 05/12/2026 est déjà passée : les résultats et toute nouvelle programmation restent à confirmer par l'école.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="section-head"><div><h2>Équipe du projet</h2><p class="sub">Les élèves contributeurs seront présentés ici avec l'accord nécessaire.</p></div></div>
+    <div class="card"><p id="contributors">Liste des contributeurs : à compléter après validation des noms et des autorisations de publication.</p></div>
+  </section>
+  <section class="section" id="admin">
+    <div class="section-head"><div><h2>Espace de mise à jour</h2><p class="sub">Modifier le contenu de cette démonstration depuis ce navigateur.</p></div></div>
+    <details class="admin">
+      <summary>Ouvrir le panneau d'administration de démonstration</summary>
+      <p><small>Prototype : les changements sont enregistrés dans le navigateur utilisé. Ils ne sont pas encore partagés avec les visiteurs du site. Un vrai espace en ligne nécessitera un hébergement et une base de données sécurisée.</small></p>
+      <div class="admin-grid">
+        <div><label for="inHistory">Historique de l'école</label><textarea id="inHistory"></textarea></div>
+        <div><label for="inRector">Nom / titre du recteur</label><input id="inRector"></div>
+        <div><label for="inDirector">Nom / titre du directeur</label><input id="inDirector"></div>
+        <div><label for="inFocal">Point focal</label><input id="inFocal"></div>
+        <div><label for="inAnnouncement">Annonce à publier</label><textarea id="inAnnouncement"></textarea></div>
+        <div><label for="inContributors">Élèves contributeurs (à publier avec autorisation)</label><textarea id="inContributors"></textarea></div>
+        <div><label for="inScore1">Résultat 7ème A – 7ème D</label><input id="inScore1"></div>
+        <div><label for="inScore2">Résultat 7ème B – 7ème E</label><input id="inScore2"></div>
+        <div><label for="inScore3">Résultat 7ème C – 8ème C</label><input id="inScore3"></div>
+      </div>
+      <div class="admin-actions"><button class="btn save" id="save">Enregistrer les modifications</button><button class="btn reset" id="reset">Réinitialiser la démonstration</button></div>
+      <p id="status" role="status" aria-live="polite"></p>
+    </details>
+  </section>
+  <div class="notice"><strong>Protection des élèves :</strong> ne publiez pas les noms complets, photos, numéros ou autres données personnelles des élèves mineurs sans l'autorisation de l'école et des parents ou responsables légaux. Préférez des informations scolaires validées.</div>
+</main>
+<footer><div class="footer-inner">© <span id="year"></span> NTOLANI VIRTUEL · Portail d'information scolaire<br>Projet de présentation — informations à valider par l'établissement.</div></footer>
+<script>
+const defaults={
+ history:"L'histoire de l'école sera publiée ici. Cette rubrique présentera sa création, son évolution, ses réalisations et sa vision pour l'avenir.",
+ rector:"Recteur : à compléter", director:"Directeur / D.D. : à compléter", focal:"Point focal : à compléter",
+ announcement:"Bienvenue sur NTOLANI VIRTUEL. Les annonces officielles seront ajoutées par l'équipe de gestion du site.",
+ contributors:"Liste des contributeurs : à compléter après validation des noms et des autorisations de publication.",
+ score1:"Résultat à publier",score2:"Résultat à publier",score3:"Résultat à publier"
+};
+const ids={history:"inHistory",rector:"inRector",director:"inDirector",focal:"inFocal",announcement:"inAnnouncement",contributors:"inContributors",score1:"inScore1",score2:"inScore2",score3:"inScore3"};
+function apply(data){for(const [key,val] of Object.entries(data)){const el=document.getElementById(key);if(el)el.textContent=val;}}
+function fill(data){for(const [key,id] of Object.entries(ids)){document.getElementById(id).value=data[key]??defaults[key];}}
+function current(){const d={};for(const [key,id] of Object.entries(ids))d[key]=document.getElementById(id).value.trim()||defaults[key];return d;}
+document.getElementById("year").textContent=new Date().getFullYear();
+let saved={...defaults};try{saved={...defaults,...JSON.parse(localStorage.getItem("ntolaniVirtuel")||"{}")};}catch(e){}
+apply(saved);fill(saved);
+document.getElementById("save").addEventListener("click",()=>{saved=current();localStorage.setItem("ntolaniVirtuel",JSON.stringify(saved));apply(saved);document.getElementById("status").textContent="Modifications enregistrées dans ce navigateur.";});
+document.getElementById("reset").addEventListener("click",()=>{localStorage.removeItem("ntolaniVirtuel");saved={...defaults};apply(saved);fill(saved);document.getElementById("status").textContent="Démonstration réinitialisée.";});
+</script>
+</body></html>
